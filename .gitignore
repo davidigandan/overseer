@@ -1,2 +1,4 @@
 kokoro-cache/
 kokoro-out/
+.env
+tailscale*
